@@ -1,0 +1,45 @@
+"column_name","data_type","character_maximum_length","is_nullable","column_default"
+"id","integer",NULL,"NO","nextval('ordenpedidos_id_seq'::regclass)"
+"proveedor_id","integer",NULL,"YES",NULL
+"formapago_id","smallint",NULL,"YES",NULL
+"plazodias","smallint",NULL,"YES",NULL
+"vencefecha","date",NULL,"YES",NULL
+"estado_id","smallint",NULL,"YES","1"
+"creadopor_id","smallint",NULL,"YES",NULL
+"created_at","timestamp without time zone",NULL,"YES",NULL
+"updated_at","timestamp without time zone",NULL,"YES",NULL
+"anuladopor_id","smallint",NULL,"YES",NULL
+"anuladofecha","timestamp without time zone",NULL,"YES",NULL
+"valorinicial","numeric",NULL,"YES",NULL
+"valordescuento","numeric",NULL,"YES",NULL
+"valoriva","numeric",NULL,"YES",NULL
+"valorfinal","numeric",NULL,"YES",NULL
+"cliente_id","smallint",NULL,"YES",NULL
+"sede_id","smallint",NULL,"YES",NULL
+"nota","text",NULL,"YES",NULL
+"modalidadpago_id","smallint",NULL,"YES",NULL
+"metodopago_id","smallint",NULL,"YES",NULL
+"cotizacioneskey","character varying",32,"YES",NULL
+"referenciatransaccion","character varying",32,"YES",NULL
+"clienteserialfactura_id","smallint",NULL,"YES",NULL
+"consecutivo","integer",NULL,"YES",NULL
+"valorrecibido","numeric",NULL,"YES",NULL
+"subcuenta_porcobrar","numeric",NULL,"YES",NULL
+"precioventaiva","numeric",NULL,"YES","0"
+"valorporpagar","numeric",NULL,"YES","0"
+"valorabonado","numeric",NULL,"YES","0"
+"valortraslado","numeric",NULL,"YES","0"
+"moneda_id","smallint",NULL,"YES",NULL
+"trm","numeric",NULL,"YES",NULL
+"tipoventa_id","smallint",NULL,"YES",NULL
+"tasadescuentogral","numeric",NULL,"YES","0"
+"valordescuentogral","numeric",NULL,"YES","0"
+"valorfinaldescuentogral","numeric",NULL,"YES","0"
+"tipodocumento_id","smallint",NULL,"YES",NULL
+"factura_id","integer",NULL,"YES",NULL
+"ordencompra_id","integer",NULL,"YES",NULL
+"crmcontacto_id","smallint",NULL,"YES",NULL
+"cotizacion_id","integer",NULL,"YES",NULL
+"fechareferenciatransaccion","date",NULL,"YES",NULL
+"fechareferencia","date",NULL,"YES",NULL
+"tipo","integer",NULL,"NO","1"

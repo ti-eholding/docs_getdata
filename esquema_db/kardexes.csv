@@ -1,0 +1,29 @@
+"column_name","data_type","character_maximum_length","is_nullable","column_default"
+"id","integer",NULL,"NO","nextval('kardexes_id_seq'::regclass)"
+"kardex_id","integer",NULL,"YES",NULL
+"kardexkey","character varying",32,"NO",NULL
+"cliente_id","smallint",NULL,"NO",NULL
+"estado_id","smallint",NULL,"NO",NULL
+"ordencompra_id","integer",NULL,"YES",NULL
+"trasladoinsumo_id","integer",NULL,"YES",NULL
+"devolucioninsumo_id","integer",NULL,"YES",NULL
+"bodega_id","integer",NULL,"NO",NULL
+"insumo_id","integer",NULL,"NO",NULL
+"movimiento_id","smallint",NULL,"YES",NULL
+"insumovalor","numeric",NULL,"YES",NULL
+"insumocantidad","numeric",NULL,"YES",NULL
+"destinobodega_id","integer",NULL,"YES",NULL
+"destinocantidad","numeric",NULL,"YES",NULL
+"insumosaldo","numeric",NULL,"YES",NULL
+"transitocantidad","numeric",NULL,"YES","0"
+"creadopor","integer",NULL,"YES",NULL
+"created_at","timestamp without time zone",NULL,"YES",NULL
+"updated_at","timestamp without time zone",NULL,"YES",NULL
+"modificadopor","integer",NULL,"YES",NULL
+"pedidoinsumo_id","integer",NULL,"YES",NULL
+"facturaventa_id","integer",NULL,"YES",NULL
+"lote","character varying",50,"YES",NULL
+"nota","text",NULL,"YES",NULL
+"movimientoalmacen_id","bigint",NULL,"YES",NULL
+"saldoacumulado","numeric",NULL,"NO","'0'::numeric"
+"fecha_vencimiento","date",NULL,"YES",NULL

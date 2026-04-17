@@ -1,0 +1,55 @@
+{
+  "comentario": "Ejemplo con proveedor específico por concepto. Si el concepto tiene proveedor, ese se usa; si no, se usa el proveedor raíz.",
+  "fechacreaciondocumento": "2024-12-25",
+  "creado_por_id": 1,
+  "referencia": "ADJ-2024-002",
+  "descripcion": "Ajuste contable con múltiples proveedores - Concepto 1 usa proveedor específico, Concepto 2 usa proveedor raíz",
+  "tipodocumentointerno_id": 18,
+  "documentointerno_id": null,
+  "estado_id": 1,
+  "cierre": false,
+  "proveedor": {
+    "nombre": "PROVIDER DEFAULT",
+    "identificacion": "800111222",
+    "tipodocumento_id": 6,
+    "vinculocomercial_id": 1,
+    "telefonocelular": "3009999999",
+    "contactoemail": "default@provider.com",
+    "pais_id": 46
+  },
+  "conceptos": [
+    {
+      "subcuenta_id": 2105,
+      "descripcion": "Cuentas por pagar - ACME CORP - Pago parcial",
+      "valordebitos": 500000,
+      "valorcreditos": 0,
+      "proveedor": {
+        "nombre": "ACME CORP",
+        "identificacion": "900123456",
+        "tipodocumento_id": 6,
+        "vinculocomercial_id": 1,
+        "telefonocelular": "3001234567",
+        "contactoemail": "contact@acme.com",
+        "pais_id": 46
+      },
+      "sede_id": 1,
+      "cencosto_id": 5
+    },
+    {
+      "subcuenta_id": 2105,
+      "descripcion": "Cuentas por pagar - Proveedor Default - Ajuste adicional",
+      "valordebitos": 500000,
+      "valorcreditos": 0,
+      "sede_id": 1,
+      "cencosto_id": 5
+    },
+    {
+      "subcuenta_id": 1105,
+      "descripcion": "Bancos - Salida por pagos varios",
+      "valordebitos": 0,
+      "valorcreditos": 1000000,
+      "sede_id": 1,
+      "cencosto_id": 5
+    }
+  ]
+}

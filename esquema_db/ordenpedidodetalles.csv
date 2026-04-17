@@ -1,0 +1,32 @@
+"column_name","data_type","character_maximum_length","is_nullable","column_default"
+"id","integer",NULL,"NO","nextval('ordenpedidodetalles_id_seq'::regclass)"
+"ordenpedido_id","integer",NULL,"YES",NULL
+"insumo_id","integer",NULL,"YES",NULL
+"cantidad","smallint",NULL,"YES",NULL
+"valorunidad","numeric",NULL,"YES",NULL
+"tasadescuento","numeric",NULL,"YES",NULL
+"valordescuento","numeric",NULL,"YES",NULL
+"tasaimpuesto","numeric",NULL,"YES",NULL
+"valorimpuesto","numeric",NULL,"YES",NULL
+"valortotal","numeric",NULL,"YES",NULL
+"estado_id","smallint",NULL,"YES",NULL
+"creadopor_id","smallint",NULL,"YES",NULL
+"created_at","timestamp without time zone",NULL,"YES",NULL
+"updated_at","timestamp without time zone",NULL,"YES",NULL
+"anuladopor_id","smallint",NULL,"YES",NULL
+"anuladofecha","timestamp without time zone",NULL,"YES",NULL
+"descuentounidad","numeric",NULL,"YES",NULL
+"impuestounidad","numeric",NULL,"YES",NULL
+"devolucioncantidad","integer",NULL,"YES","0"
+"subcuenta_impuesto","character varying",10,"YES",NULL
+"valorunidadexterior","numeric",NULL,"YES",NULL
+"valordescuentoexterior","numeric",NULL,"YES",NULL
+"valortotalexterior","numeric",NULL,"YES",NULL
+"diasentrega","smallint",NULL,"YES","0"
+"despachado","smallint",NULL,"YES","0"
+"facturado","smallint",NULL,"YES","0"
+"nota","text",NULL,"YES",NULL
+"crmcontacto_id","smallint",NULL,"YES",NULL
+"ordencompraprov_id","integer",NULL,"YES",NULL
+"fechaentrega","date",NULL,"YES",NULL
+"indice","smallint",NULL,"NO","1"

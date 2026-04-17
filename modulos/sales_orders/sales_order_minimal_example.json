@@ -1,0 +1,18 @@
+{
+  "cliente_id": 1005,
+  "proveedor_id": 1,
+  "tipo": 1,
+  "tipodocumento_id": 1,
+  "vencefecha": "2025-12-31",
+  "moneda_id": 1,
+  "tipoventa_id": 0,
+  "nota": "Orden mínima de prueba",
+  "external_reference": "MIN-TEST-001",
+  "detalles": [
+    {
+      "insumo_id": 1,
+      "cantidad": 1,
+      "indice": 1
+    }
+  ]
+}

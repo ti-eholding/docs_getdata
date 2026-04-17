@@ -1,0 +1,4 @@
+"table_name","column_name","foreign_table_name","foreign_column_name"
+"ordenpedidodetalles","ordenpedido_id","ordenpedidos","id"
+"bodegas","cencosto_id","cencostos","id"
+"bodegas","parent_id","bodegas","id"

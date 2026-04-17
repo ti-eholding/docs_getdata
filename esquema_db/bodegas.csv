@@ -1,0 +1,26 @@
+"column_name","data_type","character_maximum_length","is_nullable","column_default"
+"id","integer",NULL,"NO","nextval('bodegas_id_seq'::regclass)"
+"nombre","character varying",255,"NO",NULL
+"bodegakey","character varying",32,"NO",NULL
+"tipobodega_id","smallint",NULL,"NO",NULL
+"cliente_id","smallint",NULL,"NO",NULL
+"estado_id","smallint",NULL,"NO","1"
+"proyecto_id","integer",NULL,"YES",NULL
+"presupuestoactividad_id","integer",NULL,"YES",NULL
+"clienteserialfactura_id","smallint",NULL,"YES",NULL
+"centrooperacion_id","integer",NULL,"NO","1"
+"responsable_id","smallint",NULL,"NO","6"
+"cencosto_id","bigint",NULL,"NO","'1'::bigint"
+"parent_id","integer",NULL,"YES",NULL
+"nivel","smallint",NULL,"NO","'1'::smallint"
+"codigo","character varying",50,"YES",NULL
+"orden","smallint",NULL,"NO","'0'::smallint"
+"tipo_ubicacion","character varying",50,"YES",NULL
+"descripcion","text",NULL,"YES",NULL
+"capacidad_maxima","numeric",NULL,"YES",NULL
+"unidad_capacidad","character varying",20,"YES",NULL
+"created_at","timestamp without time zone",NULL,"YES",NULL
+"updated_at","timestamp without time zone",NULL,"YES",NULL
+"deleted_at","timestamp without time zone",NULL,"YES",NULL
+"creadopor","integer",NULL,"YES",NULL
+"metodopago_ids","json",NULL,"YES",NULL

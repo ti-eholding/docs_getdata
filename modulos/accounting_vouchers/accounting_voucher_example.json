@@ -1,0 +1,37 @@
+{
+  "fechacreaciondocumento": "2024-12-25",
+  "creado_por_id": 1,
+  "referencia": "ADJ-2024-001",
+  "descripcion": "Ajuste por error en contabilidad - Reducción de deuda por descuento",
+  "tipodocumentointerno_id": 18,
+  "documentointerno_id": null,
+  "estado_id": 1,
+  "cierre": false,
+  "proveedor": {
+    "nombre": "ACME CORP",
+    "identificacion": "900123456",
+    "tipodocumento_id": 6,
+    "vinculocomercial_id": 1,
+    "telefonocelular": "3001234567",
+    "contactoemail": "contact@acme.com",
+    "pais_id": 46
+  },
+  "conceptos": [
+    {
+      "subcuenta_id": 2105,
+      "descripcion": "Cuentas por pagar - Acme Corp - Descuento por pronto pago",
+      "valordebitos": 1000000,
+      "valorcreditos": 0,
+      "sede_id": 1,
+      "cencosto_id": 5
+    },
+    {
+      "subcuenta_id": 1105,
+      "descripcion": "Bancos - Ingreso por descuento en pago",
+      "valordebitos": 0,
+      "valorcreditos": 1000000,
+      "sede_id": 1,
+      "cencosto_id": 5
+    }
+  ]
+}

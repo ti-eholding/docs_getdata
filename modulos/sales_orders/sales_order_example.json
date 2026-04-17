@@ -1,0 +1,40 @@
+{
+  "cliente_id": 1005,
+  "proveedor_id": 1,
+  "sede_id": 1,
+  "tipo": 1,
+  "tipodocumento_id": 1,
+  "vencefecha": "2025-12-31",
+  "formapago_id": null,
+  "plazodias": 0,
+  "modalidadpago_id": null,
+  "metodopago_id": null,
+  "moneda_id": 1,
+  "trm": null,
+  "tipoventa_id": 0,
+  "nota": "Orden de pedido directa de prueba desde API",
+  "referenciatransaccion": "REF-CLIENT-PO-2025-001",
+  "fechareferenciatransaccion": "2025-12-02",
+  "crmcontacto_id": null,
+  "external_reference": "SALES-ORDER-API-TEST-001",
+  "detalles": [
+    {
+      "insumo_id": 1,
+      "cantidad": 2,
+      "valorunidad": null,
+      "tasadescuento": 0,
+      "tasaimpuesto": null,
+      "nota": "Producto 1 - Precio y tasa de IVA se tomarán del producto",
+      "indice": 1
+    },
+    {
+      "insumo_id": 1,
+      "cantidad": 1,
+      "valorunidad": 114117.65,
+      "tasadescuento": 5,
+      "tasaimpuesto": 19,
+      "nota": "Producto 2 - Con descuento del 5%",
+      "indice": 2
+    }
+  ]
+}

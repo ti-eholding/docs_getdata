@@ -1,0 +1,36 @@
+"column_name","data_type","character_maximum_length","is_nullable","column_default"
+"id","integer",NULL,"NO","nextval('insumos_id_seq'::regclass)"
+"insumokey","character varying",32,"YES",NULL
+"nombre","text",NULL,"NO",NULL
+"codigointerno","character varying",16,"YES",NULL
+"cliente_id","smallint",NULL,"NO",NULL
+"estado_id","smallint",NULL,"YES","1"
+"insumounidadmedida_id","integer",NULL,"YES",NULL
+"insumocategoria_id","integer",NULL,"YES",NULL
+"insumosubcategoria_id","integer",NULL,"YES",NULL
+"gravadoiva","smallint",NULL,"YES",NULL
+"tasaiva","numeric",NULL,"YES",NULL
+"valorbase","double precision",NULL,"YES",NULL
+"creadopor","integer",NULL,"YES",NULL
+"created_at","timestamp without time zone",NULL,"YES",NULL
+"updated_at","timestamp without time zone",NULL,"YES",NULL
+"tipoproducto_id","smallint",NULL,"YES","1"
+"diasreorden","smallint",NULL,"YES",NULL
+"categoriaabc_id","character varying",1,"YES",NULL
+"valorventa","double precision",NULL,"YES",NULL
+"sugeridoproveedor_id","integer",NULL,"YES",NULL
+"contablesubcuentacompra_id","integer",NULL,"YES",NULL
+"contablesubcuentaventa_id","integer",NULL,"YES",NULL
+"marca","character varying",128,"YES",NULL
+"referencia","character varying",32,"YES",NULL
+"contableivatipo_id","smallint",NULL,"YES",NULL
+"contablesubcuentacompradevolucion_id","integer",NULL,"YES",NULL
+"contablesubcuentaventadevolucion_id","integer",NULL,"YES",NULL
+"contablesubcuentacostoventa_id","integer",NULL,"YES",NULL
+"valorventaiva","numeric",NULL,"YES","0"
+"fichatecnica","character varying",NULL,"YES",NULL
+"imageninsumo1","character varying",NULL,"YES",NULL
+"imageninsumo2","character varying",NULL,"YES",NULL
+"alias","text",NULL,"YES",NULL
+"insumosubcatauxiliar_id","smallint",NULL,"YES","0"
+"codigo_barras","character varying",100,"YES",NULL

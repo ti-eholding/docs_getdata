@@ -1,0 +1,48 @@
+{
+  "batch_id": "BATCH-SALES-2025-12-02-001",
+  "client_reference": "Lote de órdenes mensuales diciembre",
+  "validate_only": false,
+  "continue_on_error": true,
+  "orders": [
+    {
+      "cliente_id": 1005,
+      "proveedor_id": 1,
+      "sede_id": 1,
+      "tipo": 1,
+      "tipodocumento_id": 1,
+      "vencefecha": "2025-12-31",
+      "moneda_id": 1,
+      "tipoventa_id": 0,
+      "nota": "Primera orden del lote",
+      "external_reference": "BATCH-ORDER-001",
+      "detalles": [
+        {
+          "insumo_id": 1,
+          "cantidad": 2,
+          "tasadescuento": 0,
+          "indice": 1
+        }
+      ]
+    },
+    {
+      "cliente_id": 1005,
+      "proveedor_id": 1,
+      "sede_id": 1,
+      "tipo": 1,
+      "tipodocumento_id": 1,
+      "vencefecha": "2025-12-31",
+      "moneda_id": 1,
+      "tipoventa_id": 0,
+      "nota": "Segunda orden del lote",
+      "external_reference": "BATCH-ORDER-002",
+      "detalles": [
+        {
+          "insumo_id": 1,
+          "cantidad": 1,
+          "tasadescuento": 5,
+          "indice": 1
+        }
+      ]
+    }
+  ]
+}
